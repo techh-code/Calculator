@@ -7,15 +7,15 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="calculator">
-      <h1>Smart Calculator</h1>
-
+  
+    <div class="calculator ">
+   <h1>Smart Calculator</h1>
       <div class="cal">
         <div class="expression"> </div>
         <div class="result">0</div>
       </div>
 
-      <div class="buttons">
+      <div class="buttons flex">
         <button onclick="clearDisplay()">C</button>
         <button onclick="deleteNumber()">✕</button>
         <button onclick="appendvalue('%')">%</button>
@@ -43,7 +43,7 @@
       </div>
 
       <ul id="history"></ul>
-      <button onclick="clearDisplay()">Clear History</button>
+      <button class="history-btn " onclick="clearDisplay()">Clear History</button>
 
     </div>
 

@@ -1,37 +1,64 @@
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
 }
-.flex{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
 }
-
-
-.calculator{
- box-sizing: border-box;
-border: 2px solid grey;
-width: 100%;
-max-width: 380px;
-min-height: 50vh;
-border-radius: 10px;
-overflow: hidden;
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
-.cal{
-border: 1px solid black;
-width: 100%;
-max-width: 380px;
-min-height: 4vh;
-display: flex;
-justify-content: end;
-align-items: center;
+.calculator {
+  /* margin-top: 225px; */
+
+  border-radius: 15px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 380px;
+  min-height: 90vh;
+  border-radius: 10px;
+  overflow: hidden;
+}
+h1 {
+  font-size: 3em;
+  margin: 40px 10px;
 }
 
-.buttons{
-    max-width: 270px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);   
+.cal {
+  background-color: white;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 380px;
+  min-height: 4vh;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.buttons {
+    margin-top: 150px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.buttons button {
+  padding: 15px;
+  font-size: larger;
+  border-color: rgb(94, 73, 171);
+}
+.history-btn {
+  position: relative;
+  left: 30%;
+  padding: 8px 20px;
+  margin-top: 15px;
+  font-size: 20px;
+  border-radius: 12px;
+  border: none;
+  background-color: rgb(176, 179, 249);
 }
