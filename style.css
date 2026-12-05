@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.calculator{
+ box-sizing: border-box;
+border: 2px solid grey;
+width: 100%;
+max-width: 380px;
+min-height: 50vh;
+border-radius: 10px;
+overflow: hidden;
+}
+
+.cal{
+border: 1px solid black;
+width: 100%;
+max-width: 380px;
+min-height: 4vh;
+display: flex;
+justify-content: end;
+align-items: center;
+}
+
+.buttons{
+    max-width: 270px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <h1>Smart Calculator</h1>
+
+      <div class="cal">
+        <div class="expression"> </div>
+        <div class="result">0</div>
+      </div>
+
+      <div class="buttons">
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="deleteNumber()">✕</button>
+        <button onclick="appendvalue('%')">%</button>
+        <button onclick="appendvalue('÷')">÷</button>
+
+        <button onclick="appendvalue('7')">7</button>
+        <button onclick="appendvalue('8')">8</button>
+        <button onclick="appendvalue('9')">9</button>
+        <button onclick="appendvalue('*')">×</button>
+
+        <button onclick="appendvalue('4')">4</button>
+        <button onclick="appendvalue('5')">5</button>
+        <button onclick="appendvalue('6')">6</button>
+        <button onclick="appendvalue('-')">-</button>
+
+        <button onclick="appendvalue('1')">1</button>
+        <button onclick="appendvalue('2')">2</button>
+        <button onclick="appendvalue('3')">3</button>
+        <button onclick="appendvalue('+')">+</button>
+
+        <button onclick="appendValue('0')">0</button>
+        <button onclick="appendValue('.')">.</button>
+        <button onclick="calculate()">=</button>
+         <button onclick="clearDisplay()">C</button>
+      </div>
+
+      <ul id="history"></ul>
+      <button onclick="clearDisplay()">Clear History</button>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
