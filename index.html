@@ -10,36 +10,36 @@
   
     <div class="calculator ">
    <h1>Smart Calculator</h1>
-      <div class="cal">
+      <div class="cal" id="display">
         <div class="expression"> </div>
         <div class="result">0</div>
       </div>
-
+        <!-- <input type="text" class="cal" id="display" value="0" readonly> -->
       <div class="buttons flex">
         <button onclick="clearDisplay()">C</button>
-        <button onclick="deleteNumber()">✕</button>
+        <button onclick="deleteNumber()">Del</button>
         <button onclick="appendvalue('%')">%</button>
-        <button onclick="appendvalue('÷')">÷</button>
+        <button class="orang" onclick="appendvalue('/')">÷</button>
 
         <button onclick="appendvalue('7')">7</button>
         <button onclick="appendvalue('8')">8</button>
         <button onclick="appendvalue('9')">9</button>
-        <button onclick="appendvalue('*')">×</button>
+        <button class="orang"  onclick="appendvalue('*')">×</button>
 
         <button onclick="appendvalue('4')">4</button>
         <button onclick="appendvalue('5')">5</button>
         <button onclick="appendvalue('6')">6</button>
-        <button onclick="appendvalue('-')">-</button>
+        <button class="orang"  onclick="appendvalue('-')">-</button>
 
         <button onclick="appendvalue('1')">1</button>
         <button onclick="appendvalue('2')">2</button>
         <button onclick="appendvalue('3')">3</button>
-        <button onclick="appendvalue('+')">+</button>
+        <button class="orang"  onclick="appendvalue('+')">+</button>
 
-        <button onclick="appendValue('0')">0</button>
-        <button onclick="appendValue('.')">.</button>
-        <button onclick="calculate()">=</button>
-         <button onclick="clearDisplay()">C</button>
+        <button class="orang" onclick="appendValue('0')">0</button>
+        <button class="orang"  onclick="appendValue('.')">.</button>
+        <button class="orang"  onclick="calculate()">=</button>
+         <button class="orang"  onclick="clearDisplay()">C</button>
       </div>
 
       <ul id="history"></ul>

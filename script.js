@@ -1,48 +1,51 @@
-const display = document.getElementById("display");
+
+const Display = document.getElementById("display");
 const historylist = document.getElementById("history");
 
-function appendValue(value) {
-  display.value += value;
-}
+const expression = document.querySelector(".expression");
+const resultDisplay = document.querySelector(".result");
 
+let currentInput = "";
+
+// All Clear
 function clearDisplay() {
-  display.value = "";
+    currentInput = "";
+    expression.textContent = "";
+    resultDisplay.textContent = "0";
 }
 
+// Delete last number
 function deleteNumber() {
-  display.value = display.value.slice(0, -1);
+    currentInput = currentInput.slice(0, -1);
+    resultDisplay.textContent = currentInput || "0";
 }
 
+// Add value
+function appendvalue(value) {
+    currentInput += value;
+    resultDisplay.textContent = currentInput;
+}
+
+// Calculate
 function calculate() {
-  try {
-    const expression = display.value;
-    if (!/^[0-9+\-*/().%\s]+$/.test(expression)) {
-      throw new Error("Invalid input");
+    try {
+        if (currentInput === "") {
+            return;
+        }
+
+        const result = Function("return " + currentInput)();
+
+        if (!Number.isFinite(result)) {
+            resultDisplay.textContent = "Error";
+            return;
+        }
+
+        expression.textContent = currentInput + " =";
+        resultDisplay.textContent = result;
+
+        currentInput = String(result);
+
+    } catch (error) {
+        resultDisplay.textContent = "Error";
     }
-    const result = Function('" use strict"; return (' + expression + ")")();
-    if (!Number.isFinite(result)) {
-      throw new Error("Invalid calculation");
-    }
-    addHistory(expression + "=" + result);
-    display.value = result;
-  } catch (error) {
-    display.value = "Error";
-  }
-}
-
-
-function addHistory(value) {
-
-    const li = document.createElement("li");
-
-    li.textContent = value;
-
-    historyList.appendChild(li);
-
-}
-
-function clearHistory() {
-
-    historyList.innerHTML = "";
-
 }
